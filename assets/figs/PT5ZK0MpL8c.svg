@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260" role="img" aria-label="الحرباء بتغيّر لونها بشبكة كريستالات جوانين قطرها 127 نانومتر، المسافات بينها بتتغيّر 30% بين الراحة والإثارة، وطبقة أعمق بتردد 45% من طاقة الشمس في تحت الحمراء">
+<rect width="720" height="260" fill="#f7f9fb" stroke="#dbe4e8"/>
+<g transform="translate(40,0)"><text x="0" y="120" font-family="sans-serif" font-size="40" fill="#0b57d0">127.4 نانومتر</text><text x="0" y="160" font-family="sans-serif" font-size="19" fill="#33414a">قطر الكريستالة</text></g>
+<g transform="translate(260,0)"><text x="0" y="120" font-family="sans-serif" font-size="40" fill="#0b57d0">30%</text><text x="0" y="160" font-family="sans-serif" font-size="19" fill="#33414a">تغيّر المسافات</text></g>
+<g transform="translate(480,0)"><text x="0" y="120" font-family="sans-serif" font-size="40" fill="#0b57d0">45%</text><text x="0" y="160" font-family="sans-serif" font-size="19" fill="#33414a">طاقة الشمس المترددة</text></g>
+</svg>
