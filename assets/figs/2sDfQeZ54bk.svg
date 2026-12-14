@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260" role="img" aria-label="بطاقة أرقام: 12,400 لـ36,000 فرد بالغ، رحلة 5,000 كيلومتر بمعدل 640 كيلومتر في اليوم، وانخفاض 80% في البلقان">
+<rect width="720" height="260" fill="#f7f9fb" stroke="#dbe4e8"/>
+<g transform="translate(40,0)"><text x="0" y="120" font-family="sans-serif" font-size="34" fill="#0b57d0">12,400-36,000</text><text x="0" y="160" font-family="sans-serif" font-size="19" fill="#33414a">فرد بالغ</text></g>
+<g transform="translate(260,0)"><text x="0" y="120" font-family="sans-serif" font-size="34" fill="#0b57d0">5,000 كم</text><text x="0" y="160" font-family="sans-serif" font-size="19" fill="#33414a">رحلة الهجرة</text></g>
+<g transform="translate(480,0)"><text x="0" y="120" font-family="sans-serif" font-size="34" fill="#0b57d0">80%</text><text x="0" y="160" font-family="sans-serif" font-size="19" fill="#33414a">انخفاض البلقان</text></g>
+</svg>
