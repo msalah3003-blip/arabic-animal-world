@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260" role="img" aria-label="نقار الخشب: 20-25 ضربة في الثانية، وتباطؤ 1,000 g">
+<rect width="720" height="260" fill="#f7f9fb" stroke="#dbe4e8"/>
+<g transform="translate(40,0)">
+<text x="0" y="120" font-family="sans-serif" font-size="42" fill="#0b57d0">20-25</text>
+<text x="0" y="160" font-family="sans-serif" font-size="20" fill="#33414a">الضربات/ثانية</text>
+</g>
+<g transform="translate(260,0)">
+<text x="0" y="120" font-family="sans-serif" font-size="42" fill="#0b57d0">1,000 g</text>
+<text x="0" y="160" font-family="sans-serif" font-size="20" fill="#33414a">التباطؤ</text>
+</g>
+<g transform="translate(480,0)">
+<text x="0" y="120" font-family="sans-serif" font-size="42" fill="#0b57d0">1.8 مم</text>
+<text x="0" y="160" font-family="sans-serif" font-size="20" fill="#33414a">مسافة التوقف</text>
+</g>
+</svg>

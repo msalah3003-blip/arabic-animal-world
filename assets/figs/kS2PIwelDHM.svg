@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260" role="img" aria-label="خرخرة القطط: 26.3 هرتز، ووسادات نسيجية بقطر 4 ملليمتر">
+<rect width="720" height="260" fill="#f7f9fb" stroke="#dbe4e8"/>
+<g transform="translate(40,0)">
+<text x="0" y="120" font-family="sans-serif" font-size="42" fill="#0b57d0">26.3 هرتز</text>
+<text x="0" y="160" font-family="sans-serif" font-size="20" fill="#33414a">التردد</text>
+</g>
+<g transform="translate(260,0)">
+<text x="0" y="120" font-family="sans-serif" font-size="42" fill="#0b57d0">4 مم</text>
+<text x="0" y="160" font-family="sans-serif" font-size="20" fill="#33414a">وسادات النسيج</text>
+</g>
+<g transform="translate(480,0)">
+<text x="0" y="120" font-family="sans-serif" font-size="42" fill="#0b57d0">1,578</text>
+<text x="0" y="160" font-family="sans-serif" font-size="20" fill="#33414a">الذبذبات/دقيقة</text>
+</g>
+</svg>

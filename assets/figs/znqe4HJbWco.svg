@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260" role="img" aria-label="حوت الرأس القوسي: عمر 211 سنة، وجمجمة طولها 502.9 سنتيمتر">
+<rect width="720" height="260" fill="#f7f9fb" stroke="#dbe4e8"/>
+<g transform="translate(40,0)">
+<text x="0" y="120" font-family="sans-serif" font-size="42" fill="#0b57d0">211 سنة</text>
+<text x="0" y="160" font-family="sans-serif" font-size="20" fill="#33414a">أقصى عمر مسجل</text>
+</g>
+<g transform="translate(260,0)">
+<text x="0" y="120" font-family="sans-serif" font-size="42" fill="#0b57d0">16.5 قدم</text>
+<text x="0" y="160" font-family="sans-serif" font-size="20" fill="#33414a">طول الجمجمة</text>
+</g>
+<g transform="translate(480,0)">
+<text x="0" y="120" font-family="sans-serif" font-size="42" fill="#0b57d0">200,000 رطل</text>
+<text x="0" y="160" font-family="sans-serif" font-size="20" fill="#33414a">الوزن</text>
+</g>
+</svg>

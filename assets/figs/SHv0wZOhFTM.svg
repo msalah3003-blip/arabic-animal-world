@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260" role="img" aria-label="رقصة النحل: 1.58 مللي ثانية لكل متر، وزاوية عن الرأسي للاتجاه">
+<rect width="720" height="260" fill="#f7f9fb" stroke="#dbe4e8"/>
+<g transform="translate(40,0)">
+<text x="0" y="120" font-family="sans-serif" font-size="42" fill="#0b57d0">1.58 مللي ثانية/متر</text>
+<text x="0" y="160" font-family="sans-serif" font-size="20" fill="#33414a">المسافة</text>
+</g>
+<g transform="translate(260,0)">
+<text x="0" y="120" font-family="sans-serif" font-size="42" fill="#0b57d0">0.99</text>
+<text x="0" y="160" font-family="sans-serif" font-size="20" fill="#33414a">الارتباط</text>
+</g>
+<g transform="translate(480,0)">
+<text x="0" y="120" font-family="sans-serif" font-size="42" fill="#0b57d0">4</text>
+<text x="0" y="160" font-family="sans-serif" font-size="20" fill="#33414a">مواقع التدريب</text>
+</g>
+</svg>

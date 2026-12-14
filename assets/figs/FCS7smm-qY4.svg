@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260" role="img" aria-label="سنام الجمل: فقد 30% من الوزن مقابل 12% للثدييات، و110 لتر في 10 دقايق">
+<rect width="720" height="260" fill="#f7f9fb" stroke="#dbe4e8"/>
+<g transform="translate(40,0)">
+<text x="0" y="120" font-family="sans-serif" font-size="42" fill="#0b57d0">30%</text>
+<text x="0" y="160" font-family="sans-serif" font-size="20" fill="#33414a">تحمل الفقد</text>
+</g>
+<g transform="translate(260,0)">
+<text x="0" y="120" font-family="sans-serif" font-size="42" fill="#0b57d0">12%</text>
+<text x="0" y="160" font-family="sans-serif" font-size="20" fill="#33414a">الثدييات التانية</text>
+</g>
+<g transform="translate(480,0)">
+<text x="0" y="120" font-family="sans-serif" font-size="42" fill="#0b57d0">110 لتر/10 دقايق</text>
+<text x="0" y="160" font-family="sans-serif" font-size="20" fill="#33414a">الشرب</text>
+</g>
+</svg>

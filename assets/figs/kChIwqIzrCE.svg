@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260" role="img" aria-label="لغة جسم الأرنب: 5 قنوات إشارة و243 توليفة محتملة">
+<rect width="720" height="260" fill="#f7f9fb" stroke="#dbe4e8"/>
+<g transform="translate(40,0)">
+<text x="0" y="120" font-family="sans-serif" font-size="42" fill="#0b57d0">5</text>
+<text x="0" y="160" font-family="sans-serif" font-size="20" fill="#33414a">قنوات الإشارة</text>
+</g>
+<g transform="translate(260,0)">
+<text x="0" y="120" font-family="sans-serif" font-size="42" fill="#0b57d0">243</text>
+<text x="0" y="160" font-family="sans-serif" font-size="20" fill="#33414a">التوليفات</text>
+</g>
+<g transform="translate(480,0)">
+<text x="0" y="120" font-family="sans-serif" font-size="42" fill="#0b57d0">30%</text>
+<text x="0" y="160" font-family="sans-serif" font-size="20" fill="#33414a">نسبة وقت الاستلقاء</text>
+</g>
+</svg>

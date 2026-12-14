@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260" role="img" aria-label="فراشة الملك: 4,000-5,000 كيلومتر، ورجوع 3,500 كم على عدة أجيال">
+<rect width="720" height="260" fill="#f7f9fb" stroke="#dbe4e8"/>
+<g transform="translate(40,0)">
+<text x="0" y="120" font-family="sans-serif" font-size="42" fill="#0b57d0">4,000+ كم</text>
+<text x="0" y="160" font-family="sans-serif" font-size="20" fill="#33414a">مسافة الذهاب</text>
+</g>
+<g transform="translate(260,0)">
+<text x="0" y="120" font-family="sans-serif" font-size="42" fill="#0b57d0">3,500 كم</text>
+<text x="0" y="160" font-family="sans-serif" font-size="20" fill="#33414a">مسافة الرجوع</text>
+</g>
+<g transform="translate(480,0)">
+<text x="0" y="120" font-family="sans-serif" font-size="42" fill="#0b57d0">4-5 شهور</text>
+<text x="0" y="160" font-family="sans-serif" font-size="20" fill="#33414a">مدة الرجوع</text>
+</g>
+</svg>

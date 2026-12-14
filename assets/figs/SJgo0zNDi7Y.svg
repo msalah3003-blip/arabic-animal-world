@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260" role="img" aria-label="الخفاش: نداءات من 9 لـ200 كيلوهرتز، والصدى يرجع في 29 مللي ثانية">
+<rect width="720" height="260" fill="#f7f9fb" stroke="#dbe4e8"/>
+<g transform="translate(40,0)">
+<text x="0" y="120" font-family="sans-serif" font-size="42" fill="#0b57d0">9-200 كيلوهرتز</text>
+<text x="0" y="160" font-family="sans-serif" font-size="20" fill="#33414a">مدى النداء</text>
+</g>
+<g transform="translate(260,0)">
+<text x="0" y="120" font-family="sans-serif" font-size="42" fill="#0b57d0">20 كيلوهرتز</text>
+<text x="0" y="160" font-family="sans-serif" font-size="20" fill="#33414a">سقف سمع الإنسان</text>
+</g>
+<g transform="translate(480,0)">
+<text x="0" y="120" font-family="sans-serif" font-size="42" fill="#0b57d0">29 مللي ثانية</text>
+<text x="0" y="160" font-family="sans-serif" font-size="20" fill="#33414a">زمن الصدى</text>
+</g>
+</svg>
