@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260" role="img" aria-label="بطاقة أرقام: متوسط 4.64 أنثى في القطيع، معدل نجاح الصيد 156 من 920 محاولة، والأنثى محتاجة أكتر من سنتين لحماية صغارها">
+<rect width="720" height="260" fill="#f7f9fb" stroke="#dbe4e8"/>
+<g transform="translate(40,0)"><text x="0" y="120" font-family="sans-serif" font-size="40" fill="#0b57d0">4.64 أنثى</text><text x="0" y="160" font-family="sans-serif" font-size="19" fill="#33414a">متوسط القطيع</text></g>
+<g transform="translate(260,0)"><text x="0" y="120" font-family="sans-serif" font-size="40" fill="#0b57d0">17%</text><text x="0" y="160" font-family="sans-serif" font-size="19" fill="#33414a">نجاح الصيد</text></g>
+<g transform="translate(480,0)"><text x="0" y="120" font-family="sans-serif" font-size="40" fill="#0b57d0">سنتان+</text><text x="0" y="160" font-family="sans-serif" font-size="19" fill="#33414a">حماية الصغار</text></g>
+</svg>
