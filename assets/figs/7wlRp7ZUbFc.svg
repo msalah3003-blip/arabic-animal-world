@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260" role="img" aria-label="بطاقة أرقام: تحت −45 درجة مئوية ورياح 50 متر في الثانية، صيام الذكر 110 لـ120 يوم، وموجة التكدس 12 سنتيمتر في الثانية">
+<rect width="720" height="260" fill="#f7f9fb" stroke="#dbe4e8"/>
+<g transform="translate(40,0)"><text x="0" y="120" font-family="sans-serif" font-size="40" fill="#0b57d0">−45°C</text><text x="0" y="160" font-family="sans-serif" font-size="19" fill="#33414a">حرارة الشتاء</text></g>
+<g transform="translate(260,0)"><text x="0" y="120" font-family="sans-serif" font-size="40" fill="#0b57d0">110-120 يوم</text><text x="0" y="160" font-family="sans-serif" font-size="19" fill="#33414a">صيام الذكر</text></g>
+<g transform="translate(480,0)"><text x="0" y="120" font-family="sans-serif" font-size="40" fill="#0b57d0">12 سم/ث</text><text x="0" y="160" font-family="sans-serif" font-size="19" fill="#33414a">موجة التكدس</text></g>
+</svg>
